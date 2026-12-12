@@ -12,8 +12,6 @@ Entusiasta de novas tecnologias, com aprendizado contínuo e foco em produto.
 
 </div>
 
----
-
 ## ⚒️ Stacks
 
 <div>
@@ -26,7 +24,6 @@ Entusiasta de novas tecnologias, com aprendizado contínuo e foco em produto.
 
 </div>
 
----
 
 ## Sobre mim
 
@@ -48,7 +45,6 @@ a cada projeto. Estou aberto a oportunidades e colaborações.
 
 Contato pelo [LinkedIn](https://www.linkedin.com/in/zhwart/).
 
----
 
 ## Contato
 
